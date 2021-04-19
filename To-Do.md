@@ -5,3 +5,4 @@ Create a test script
 
 Make the default path go to the cwd if no input provided
 
+Create an add_to_sys method which will append to sys.path
